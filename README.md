@@ -180,7 +180,10 @@ cd "C:\Users\fello\Downloads\java-mini-games-main\java-mini-games-main"
 ```
  java -cp Game Jeux_Java.User
 ```
-
+Pour éviter l'erreur de base de données
+```
+java -cp "Game;lib/mysql-connector-j-8.3.0.jar" Jeux_Java.MenuGame
+```
 
  ## Remeciment
 
